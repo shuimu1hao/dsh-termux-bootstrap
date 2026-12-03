@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dshtermux环境配置问题解决",
+    "description": "安装后自动执行一次：修复 Android/Termux 上的原生绑定、flock、dsh 启动器与 pnpm，并自动安装 Termux 终端插件（dsh-termux-shell，提供 termux_bash）。运行报告写入 ~/.dsh/termux-bootstrap/<profile>/report.md，全部完成后自动关闭本插件。"
+  }
+}

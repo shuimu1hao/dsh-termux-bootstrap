@@ -1,0 +1,6 @@
+# dsh-termux-bootstrap bundle layer: one one-shot row.
+# The row repairs this Termux install, installs dsh-termux-shell, then writes
+# `disabled: true` for itself into the profile patch layer (via plugin-manager).
+- insert:
+    - id: termux-bootstrap
+      name: dsh-termux-bootstrap

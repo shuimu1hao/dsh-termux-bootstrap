@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Termux bootstrap">
+  <rect x="4" y="7.5" width="27" height="18.5" rx="3.5" fill="none" stroke="#8b949e" stroke-width="1.8"/>
+  <path d="M10 14.4 13.6 17.7 10 21" fill="none" stroke="#7ee787" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16.8 21h4.7" fill="none" stroke="#7ee787" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="27.4" cy="27" r="6.2" fill="#3fb950"/>
+  <path d="m24.6 27.1 1.9 1.9 3.6-3.8" fill="none" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,58 @@
+{
+  "name": "dsh-termux-bootstrap",
+  "version": "0.1.0",
+  "description": "dshtermux 环境配置问题解决: one-shot Termux repair for DeepSeek Harness that also installs the companion dsh-termux-shell plugin, then disables itself",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./doctor": "./lib/doctor.js",
+    "./installer": "./lib/installer.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/bootstrap.js",
+    "lib/doctor.js",
+    "lib/installer.js",
+    "lib/patch-spec.js",
+    "lib/report.js",
+    "lib/state.js",
+    "lib/util.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "engines": {
+    "dsh": ">=0.2.2-rc.3 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "*"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "termux",
+    "android",
+    "bootstrap"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shuimu1hao/dsh-termux-bootstrap.git"
+  },
+  "homepage": "https://github.com/shuimu1hao/dsh-termux-bootstrap"
+}

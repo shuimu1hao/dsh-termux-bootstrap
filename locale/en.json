@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dshtermux environment fix",
+    "description": "Runs once when installed: repairs Android/Termux native bindings, flock support, the dsh launcher and pnpm, then installs the Termux terminal plugin (dsh-termux-shell, which provides termux_bash). It writes a report to ~/.dsh/termux-bootstrap/<profile>/report.md and disables itself when the work is done."
+  }
+}
